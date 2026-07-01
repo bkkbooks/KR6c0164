@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6c0164/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  markers:
+  - {type: 其他, offset: 0, content: 心經概論, id: KR6c0164_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若心經概論
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0545.xml
+    old_id: X26n0545
+hash: sha256:da381896045667e9bc6e0be234d76a76410afc0d1dc18dcb70bc2c7b4896b5bc
