@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0164_000.yaml, hash: 'sha256:da381896045667e9bc6e0be234d76a76410afc0d1dc18dcb70bc2c7b4896b5bc'}
-  - {seq: 1, filename: KR6c0164_001.yaml, hash: 'sha256:33c11d11c63270f7c063edc95ed3fb81cc385c157bf092b362f18dd4db6c5f40'}
+  - {seq: 1, filename: KR6c0164_001.yaml, hash: 'sha256:f80d876368a2045e2b308565315b16e3c51937869cd797bc5cec2727997c3968'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0164_001.markers.yaml, hash: 'sha256:179bcaa26747e89be37e48b3a730331bd668d004c11ad36c16655b196100395b'}
+  - {seq: 0, role: markers, filename: assets/KR6c0164_000.markers.yaml, hash: 'sha256:90d4530152c77f2f791ae5e24f44a95e3eb43322c51020bd4a197e18aca83b95'}
+  - {seq: 1, role: markers, filename: assets/KR6c0164_001.markers.yaml, hash: 'sha256:1022b0282a27819f3b5d5c6875b1e964b17b0f4f09a8de21cd85c56f25d7babd'}
 table_of_contents:
 - ref:
     seq: 0
@@ -56,7 +57,4 @@ table_of_contents:
   label: No. 545-A 自書心經槩論卷後
   type: mulu
   level: 1
-hash: sha256:be7e1a72e6c212817b5337bafd71331bccab3ba51f27a1ea3d46705ad51c901a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:2f5af8b554d87aa14ecd4e281deeb0512c67aa654ab6ddf33b92e4a000fe74dc
