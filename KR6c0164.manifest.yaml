@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6c0164/v1
 canonical_location: https://kanripo.org/bkk/KR6c0164/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 般若心經概論
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0164_000.yaml, hash: 'sha256:da381896045667e9bc6e0be234d76a76410afc0d1dc18dcb70bc2c7b4896b5bc'}
-  - {seq: 1, filename: KR6c0164_001.yaml, hash: 'sha256:f80d876368a2045e2b308565315b16e3c51937869cd797bc5cec2727997c3968'}
+  - {seq: 1, filename: KR6c0164_001.yaml, hash: 'sha256:13941d537dbec6026e428a1a1438c6d789f0660919064e74164147b0365b7e52'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6c0164_000.markers.yaml, hash: 'sha256:90d4530152c77f2f791ae5e24f44a95e3eb43322c51020bd4a197e18aca83b95'}
-  - {seq: 1, role: markers, filename: assets/KR6c0164_001.markers.yaml, hash: 'sha256:1022b0282a27819f3b5d5c6875b1e964b17b0f4f09a8de21cd85c56f25d7babd'}
+  - {seq: 1, role: markers, filename: assets/KR6c0164_001.markers.yaml, hash: 'sha256:faf5452ffbba81588009ad6e5d4d02e75a512508462be6dcb758a37004a0b5e8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -57,4 +57,7 @@ table_of_contents:
   label: No. 545-A 自書心經槩論卷後
   type: mulu
   level: 1
-hash: sha256:2f5af8b554d87aa14ecd4e281deeb0512c67aa654ab6ddf33b92e4a000fe74dc
+hash: sha256:9c228028115277d0c819d059c2ee7e318d60c756f4308b9027721ecde825adbe
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
